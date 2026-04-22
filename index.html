@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smart Shopify - AI-powered shopping assistant built with Dialogflow." />
+  <title>Smart Shopify Bot | AI-Powered Shopping Assistant</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🛍️</span>
+        <span class="logo-text">Smart<span class="logo-highlight">Shopify</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#objectives" class="nav-link">Objectives</a></li>
+        <li><a href="#architecture" class="nav-link">Architecture</a></li>
+        <li><a href="#demo" class="nav-link">Try Bot</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg-animation">
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+      <div class="floating-shape shape-4"></div>
+      <div class="floating-shape shape-5"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">🤖 AI-Powered Chatbot</div>
+      <h1 class="hero-title">Smart <span class="gradient-text">Shopify</span> Bot</h1>
+      <p class="hero-subtitle">
+        Your intelligent shopping companion powered by Google Dialogflow.
+        Experience seamless product discovery, smart recommendations, and effortless ordering.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#demo" class="btn btn-primary">Try the Bot</a>
+        <a href="#about" class="btn btn-secondary">Learn More</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Intents</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="24">0</span>
+          <span class="stat-label">7 Support</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="100">0</span>
+          <span class="stat-label">% AI Driven</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="chat-mockup">
+        <div class="chat-header-mock">
+          <div class="chat-avatar">🛍️</div>
+          <div>
+            <div class="chat-name">Smart Shopify</div>
+            <div class="chat-status">● Online</div>
+          </div>
+        </div>
+
+        <div class="chat-messages-mock">
+          <div class="msg bot-msg"><span>Hi! Welcome to Smart Shopify 👋</span></div>
+          <div class="msg user-msg"><span>Show me laptops under 50000</span></div>
+          <div class="msg bot-msg"><span>Sure! Click Try Bot and use the real chatbot.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About the Bot</span>
+        <h2 class="section-title">What is <span class="gradient-text">Smart Shopify</span>?</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main">
+          <div class="about-icon">🧠</div>
+          <h3>AI-Powered Shopping Assistant</h3>
+          <p>
+            Smart Shopify is an electronics shopping assistant built using Google Dialogflow.
+            It helps users search products, compare devices, explore offers, and get support through conversation.
+          </p>
+          <p>
+            The live chatbot is available through the official Dialogflow Messenger on this page.
+          </p>
+        </div>
+
+        <div class="about-features">
+          <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <h4>Natural Language</h4>
+            <p>Understands simple user queries.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔍</div>
+            <h4>Smart Search</h4>
+            <p>Search products by category, brand, or budget.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h4>Comparison</h4>
+            <p>Compare electronics quickly.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🚚</div>
+            <h4>Order Support</h4>
+            <p>Track orders and get support info.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section objectives" id="objectives">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Goals</span>
+        <h2 class="section-title">Project <span class="gradient-text">Objectives</span></h2>
+      </div>
+
+      <div class="objectives-grid">
+        <div class="objective-card">
+          <div class="objective-number">01</div>
+          <h3>Enhance Shopping Experience</h3>
+          <p>Make electronics shopping simpler through chat.</p>
+        </div>
+        <div class="objective-card">
+          <div class="objective-number">02</div>
+          <h3>Automate Support</h3>
+          <p>Answer common product and order queries instantly.</p>
+        </div>
+        <div class="objective-card">
+          <div class="objective-number">03</div>
+          <h3>Search by Intent</h3>
+          <p>Allow natural language product discovery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section architecture" id="architecture">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Technology</span>
+        <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+      </div>
+
+      <div class="tech-grid">
+        <div class="tech-card">
+          <h4>Google Dialogflow</h4>
+          <p>NLP engine for chatbot conversation handling.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Google Cloud</h4>
+          <p>Dialogflow agent infrastructure.</p>
+        </div>
+        <div class="tech-card">
+          <h4>HTML / CSS / JS</h4>
+          <p>Frontend design and behavior.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Dialogflow Messenger</h4>
+          <p>Official website chatbot integration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section chat-experience" id="demo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Live Demo</span>
+        <h2 class="section-title">Talk to <span class="gradient-text">Smart Shopify</span></h2>
+        <p class="section-desc">
+          Click a prompt below or use the buttons to open and refresh the chatbot.
+        </p>
+      </div>
+
+      <div class="demo-box">
+        <h3>How to test</h3>
+        <p>Click any prompt below, then use the chatbot bubble at the bottom-right.</p>
+
+        <div class="demo-prompts">
+          <button class="demo-chip">hi</button>
+          <button class="demo-chip">show me laptops</button>
+          <button class="demo-chip">mobiles under 20000</button>
+          <button class="demo-chip">compare samsung and iphone</button>
+          <button class="demo-chip">track my order</button>
+        </div>
+
+        <div class="demo-actions">
+          <button id="openChatBtn" class="demo-action-btn primary-btn" type="button">Open Chat</button>
+          <button id="refreshChatBtnSection" class="demo-action-btn secondary-btn" type="button">Refresh Chat</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">🛍️</span>
+          <span class="logo-text">Smart<span class="logo-highlight">Shopify</span></span>
+          <p>AI-Powered Shopping Assistant built with Google Dialogflow</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Smart Shopify Bot</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="messenger-root"></div>
+
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+  <script src="script.js"></script>
+</body>
+</html>
